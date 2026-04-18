@@ -1,0 +1,6 @@
+PIL
+sklearn
+ot
+numpy
+pandas
+requests
